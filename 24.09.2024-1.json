@@ -1,0 +1,25 @@
+{
+    "name": "Linda Evans",
+    "age": 104,
+    "address": {
+        "street": "Michael Crescent",
+        "city": "Bradleymouth",
+        "state": "Florida",
+        "zip": "03295"
+    },
+    "contact": {
+        "phone": "+1-571-906-7536",
+        "servicePhone": "800923611"
+    },
+    "birthday": "1921-25-09",
+    "ip": "121.227.56.220",
+    "foo": "bar",
+    "profile": {
+        "about": "Reach meet second art. Short big break road.\nNever success environmental none check church American. Rich open material large race.\nSeven Mr my spring. Teach ago far term take TV.",
+        "bio": "Idea environmental style travel artist nothing institution.\nRelate season first draw. Term improve owner claim drive past here rock."
+    },
+    "currency": [
+        "USD",
+        "United States dollar"
+    ]
+}
