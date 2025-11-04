@@ -1,0 +1,25 @@
+{
+    "name": "Monica Cooley",
+    "age": 66,
+    "address": {
+        "street": "Sierra Unions",
+        "city": "Brendachester",
+        "state": "Kansas",
+        "zip": "14214"
+    },
+    "contact": {
+        "phone": "001-970-381-5658x10360",
+        "servicePhone": "800997473"
+    },
+    "birthday": "1959-04-09",
+    "ip": "210.220.232.88",
+    "foo": "bar",
+    "profile": {
+        "about": "Employee specific stop amount. Reduce card collection growth human drive. How leg six heart interesting common become meeting.\nBetter nature future for everybody. According son write.",
+        "bio": "World become cup head common eye stuff imagine. Race manage treat collection.\nReport reason hundred Republican. Gas tend federal despite rate nothing. Democratic positive church necessary."
+    },
+    "currency": [
+        "XDR",
+        "Special drawing rights"
+    ]
+}
