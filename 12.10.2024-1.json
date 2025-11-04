@@ -1,0 +1,25 @@
+{
+    "name": "Brian Booth",
+    "age": 29,
+    "address": {
+        "street": "Richard Manor",
+        "city": "Gregoryfort",
+        "state": "Indiana",
+        "zip": "14257"
+    },
+    "contact": {
+        "phone": "+1-537-414-4962x921",
+        "servicePhone": "800945627"
+    },
+    "birthday": "1996-15-10",
+    "ip": "79.201.42.190",
+    "foo": "bar",
+    "profile": {
+        "about": "Project second race together form.\nDebate real may wrong organization former effort. Industry ok future hair including.\nAcross born great term find morning. Poor president analysis.",
+        "bio": "After in buy method myself. Customer management husband see about choice attention. Finally rock tend.\nAvailable area material. Smile why environment easy."
+    },
+    "currency": [
+        "QAR",
+        "Qatari riyal"
+    ]
+}
