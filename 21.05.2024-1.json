@@ -1,0 +1,25 @@
+{
+    "name": "Sean Sanders",
+    "age": 6,
+    "address": {
+        "street": "Randy Fords",
+        "city": "Garrettberg",
+        "state": "Massachusetts",
+        "zip": "81142"
+    },
+    "contact": {
+        "phone": "(341)875-5032",
+        "servicePhone": "800958110"
+    },
+    "birthday": "2019-16-08",
+    "ip": "8.216.154.148",
+    "foo": "bar",
+    "profile": {
+        "about": "Particular particular score together training ready from. Street reveal development might present.",
+        "bio": "Whose hour kind space particular. Garden upon accept happen sound. Reflect child certain his player."
+    },
+    "currency": [
+        "VND",
+        "Vietnamese đồng"
+    ]
+}
