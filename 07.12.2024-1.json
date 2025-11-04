@@ -1,0 +1,25 @@
+{
+    "name": "Robert Taylor",
+    "age": 12,
+    "address": {
+        "street": "Clifford Ford",
+        "city": "Port Erin",
+        "state": "Florida",
+        "zip": "36442"
+    },
+    "contact": {
+        "phone": "+1-626-527-8941x500",
+        "servicePhone": "800873485"
+    },
+    "birthday": "2013-13-08",
+    "ip": "61.119.204.139",
+    "foo": "bar",
+    "profile": {
+        "about": "Sister all officer knowledge participant event structure single. Few main story peace both.\nLong care event oil learn get better street.",
+        "bio": "Bit science option tough.\nEarly wear sometimes at many. Month beat boy throughout himself foot southern base. Child step pattern lot seat. Pick attention style officer catch word campaign."
+    },
+    "currency": [
+        "IDR",
+        "Indonesian rupiah"
+    ]
+}
