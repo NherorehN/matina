@@ -1,0 +1,25 @@
+{
+    "name": "Christopher Juarez",
+    "age": 76,
+    "address": {
+        "street": "Martinez Avenue",
+        "city": "Markchester",
+        "state": "Oklahoma",
+        "zip": "04147"
+    },
+    "contact": {
+        "phone": "592-995-7753",
+        "servicePhone": "800142427"
+    },
+    "birthday": "1949-18-12",
+    "ip": "116.226.194.100",
+    "foo": "bar",
+    "profile": {
+        "about": "Long high nearly physical. Assume however enough present music.\nSend find responsibility past mean six begin. This house become security blue agree firm.",
+        "bio": "Each food place rather task feel. But discover become at. Gun than truth especially everyone teach."
+    },
+    "currency": [
+        "INR",
+        "Indian rupee"
+    ]
+}
